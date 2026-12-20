@@ -409,3 +409,87 @@ header {
         align-items: flex-start;
     }
 }
+
+
+/* =================================
+   NOVA STUDIO - HERO UPGRADE
+================================= */
+
+.hero {
+    position: relative;
+    min-height: 88vh;
+    overflow: hidden;
+    padding: 100px 12%;
+    background:
+        radial-gradient(
+            ellipse at 85% 45%,
+            rgba(167, 139, 250, 0.20),
+            transparent 42%
+        ),
+        radial-gradient(
+            ellipse at 15% 90%,
+            rgba(96, 55, 160, 0.12),
+            transparent 40%
+        ),
+        #0b0b0f;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.hero .tagline {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 1px solid rgba(167, 139, 250, 0.3);
+    border-radius: 30px;
+    background: rgba(167, 139, 250, 0.07);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(46px, 7vw, 82px);
+    font-weight: 700;
+    line-height: 1.06;
+    letter-spacing: -3px;
+    max-width: 850px;
+    margin-bottom: 28px;
+}
+
+.hero .description {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #b4afc0;
+    max-width: 570px;
+    margin-bottom: 40px;
+}
+
+.hero .primary-button {
+    padding: 17px 34px;
+    box-shadow: 0 8px 30px rgba(167, 139, 250, 0.18);
+}
+
+.hero .primary-button:hover {
+    box-shadow: 0 12px 35px rgba(167, 139, 250, 0.3);
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 78vh;
+        padding: 85px 7%;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 11vw, 60px);
+        letter-spacing: -2px;
+    }
+
+    .hero .description {
+        font-size: 16px;
+    }
+}
