@@ -8,7 +8,7 @@
 }
 
 body {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Plus Jakarta Sans', sans-serif;
     background: #0b0b0f;
     color: #ffffff;
 }
@@ -451,7 +451,7 @@ header {
 }
 
 .hero h1 {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: 'Sora', sans-serif;
     font-size: clamp(46px, 7vw, 82px);
     font-weight: 700;
     line-height: 1.06;
@@ -610,7 +610,7 @@ header {
 
 .service-card h3 {
     position: relative;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: 'Sora', sans-serif;
     font-size: 15px;
     letter-spacing: 2px;
     color: #a78bfa;
@@ -619,7 +619,7 @@ header {
 
 .service-card h4 {
     position: relative;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: 'Sora', sans-serif;
     font-size: 23px;
     margin-bottom: 17px;
 }
@@ -693,7 +693,7 @@ header {
 }
 
 .portfolio-preview h3 {
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: 'Sora', sans-serif;
     font-size: clamp(28px, 4vw, 40px);
     line-height: 1.1;
     margin-bottom: 15px;
@@ -741,7 +741,7 @@ header {
 
 .portfolio-info > span {
     color: #a78bfa;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: 'Sora', sans-serif;
 }
 
 @media (max-width: 768px) {
