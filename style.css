@@ -56,6 +56,47 @@ p {
         letter-spacing: -1px;
     }
 }
+/* NOVA STUDIO - BRAND LOGO */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #ffffff;
+    font-family: 'Sora', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+
+.brand-logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.brand-logo span {
+    transition: color 0.3s ease;
+}
+
+.brand-logo:hover span {
+    color: #a78bfa;
+}
+
+@media(max-width: 768px) {
+    .brand-logo {
+        font-size: 17px;
+        gap: 9px;
+    }
+
+    .brand-logo img {
+        width: 36px;
+        height: 36px;
+    }
+}
 /* NAVIGATION */
 header {
     width: 100%;
