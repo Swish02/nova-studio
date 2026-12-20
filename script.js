@@ -41,15 +41,19 @@ Thank you!`;
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-menuToggle.addEventListener("click", function() {
-    const isOpen = navLinks.classList.toggle("active");
+if (menuToggle && navLinks) {
 
-    menuToggle.setAttribute("aria-expanded", isOpen);
-});
+    menuToggle.addEventListener("click", function() {
+        const isOpen = navLinks.classList.toggle("active");
 
-navLinks.querySelectorAll("a").forEach(function(link) {
-    link.addEventListener("click", function() {
-        navLinks.classList.remove("active");
-        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-expanded", isOpen);
     });
-});
+
+    navLinks.querySelectorAll("a").forEach(function(link) {
+        link.addEventListener("click", function() {
+            navLinks.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+
+}
