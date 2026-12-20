@@ -31,8 +31,6 @@ Thank you!`;
     const whatsappURL =
         `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
-    window.open(whatsappURL, "_blank");
-
-    contactForm.reset();
+   window.location.href = whatsappURL;
 
 });
