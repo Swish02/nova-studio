@@ -893,3 +893,40 @@ header {
         padding: 24px;
     }
 }
+/* NOVA STUDIO - FOOTER UPGRADE */
+
+footer {
+    padding: 55px 12% 25px;
+    background: #08070b;
+    border-top: 1px solid rgba(167,139,250,.15);
+}
+
+footer p {
+    color: #85808f;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+footer a {
+    color: #aaa6b5;
+    text-decoration: none;
+    transition: color .3s ease;
+}
+
+footer a:hover {
+    color: #a78bfa;
+}
+
+footer .logo {
+    font-family: 'Sora', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+@media(max-width:768px) {
+    footer {
+        padding: 45px 7% 22px;
+        text-align: center;
+    }
+}
