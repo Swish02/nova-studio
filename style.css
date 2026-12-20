@@ -809,3 +809,87 @@ header {
         gap: 35px;
     }
 }
+/* NOVA STUDIO - CONTACT SECTION */
+
+#contact {
+    padding: 110px 12%;
+    background: #0b0b0f;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.contact-container h2 {
+    font-family: 'Sora', sans-serif;
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+.contact-container p {
+    color: #aaa6b5;
+    line-height: 1.8;
+}
+
+.contact-container form {
+    padding: 35px;
+    background: linear-gradient(145deg, #1b1824, #111016);
+    border: 1px solid rgba(167,139,250,.18);
+    border-radius: 18px;
+}
+
+.contact-container input,
+.contact-container textarea {
+    width: 100%;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    background: #0d0c12;
+    border: 1px solid #302b3b;
+    border-radius: 9px;
+    color: #fff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: .3s ease;
+}
+
+.contact-container input:focus,
+.contact-container textarea:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 0 3px rgba(167,139,250,.1);
+}
+
+.contact-container textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.contact-container input::placeholder,
+.contact-container textarea::placeholder {
+    color: #777181;
+}
+
+.contact-container form button {
+    width: 100%;
+    cursor: pointer;
+}
+
+@media(max-width:768px) {
+    #contact {
+        padding: 75px 7%;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .contact-container form {
+        padding: 24px;
+    }
+}
