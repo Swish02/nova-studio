@@ -641,3 +641,119 @@ header {
         margin-bottom: 28px;
     }
 }
+
+
+/* =================================
+   NOVA STUDIO - PORTFOLIO SHOWCASE
+================================= */
+
+#portfolio {
+    padding: 100px 12%;
+    background: #0b0b0f;
+}
+
+#portfolio .section-heading {
+    margin-bottom: 50px;
+}
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.portfolio-card {
+    overflow: hidden;
+    background: #15141c;
+    border: 1px solid #302b3b;
+    border-radius: 18px;
+    transition: 0.35s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+}
+
+.portfolio-preview {
+    min-height: 280px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-preview span {
+    color: #a78bfa;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.portfolio-preview h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.portfolio-preview p {
+    color: #c0b9ce;
+    font-size: 13px;
+}
+
+.preview-business {
+    background:
+        radial-gradient(circle at 85% 20%, #51377d, transparent 45%),
+        #211a30;
+}
+
+.preview-store {
+    background:
+        radial-gradient(circle at 80% 70%, #384c62, transparent 45%),
+        #17202c;
+}
+
+.preview-landing {
+    background:
+        radial-gradient(circle at 85% 20%, #71445e, transparent 45%),
+        #281a29;
+}
+
+.portfolio-info {
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.portfolio-info h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.portfolio-info p {
+    color: #aaa6b5;
+    font-size: 13px;
+}
+
+.portfolio-info > span {
+    color: #a78bfa;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+@media (max-width: 768px) {
+    #portfolio {
+        padding: 70px 7%;
+    }
+
+    .portfolio-container {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-preview {
+        min-height: 250px;
+    }
+}
