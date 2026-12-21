@@ -1014,3 +1014,60 @@ footer .logo {
         text-align: center;
     }
 }
+/* NOVA STUDIO - NAVBAR POLISH */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    min-height: 85px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #bcb8c8;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #a78bfa;
+}
+
+.nav-button {
+    padding: 12px 23px;
+    border: 1px solid rgba(167,139,250,0.5);
+    border-radius: 8px;
+    background: rgba(167,139,250,0.08);
+    color: #fff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    background: #a78bfa;
+    color: #0b0b0f;
+    box-shadow: 0 5px 22px rgba(167,139,250,0.2);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        min-height: 72px;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+}
