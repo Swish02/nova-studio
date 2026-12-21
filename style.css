@@ -1152,3 +1152,77 @@ footer .logo {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* NOVA STUDIO - FAQ */
+
+#faq {
+    padding: 100px 12%;
+    background: #0b0b0f;
+}
+
+#faq .section-heading {
+    margin-bottom: 45px;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    border-bottom: 1px solid rgba(167,139,250,.18);
+}
+
+.faq-question {
+    width: 100%;
+    padding: 24px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+}
+
+.faq-question span {
+    color: #a78bfa;
+    font-size: 25px;
+    transition: transform .3s ease;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 35px 22px 5px;
+}
+
+.faq-answer p {
+    color: #aaa6b5;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+.faq-item.active .faq-question span {
+    transform: rotate(45deg);
+}
+
+@media(max-width:768px) {
+    #faq {
+        padding: 75px 7%;
+    }
+
+    .faq-question {
+        font-size: 14px;
+        padding: 20px 3px;
+    }
+}
