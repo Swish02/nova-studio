@@ -1226,3 +1226,46 @@ footer .logo {
         padding: 20px 3px;
     }
 }
+
+/* FLOATING WHATSAPP BUTTON */
+
+.whatsapp-float {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border-radius: 50px;
+    background: #a78bfa;
+    color: #0b0b0f;
+    text-decoration: none;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 8px 25px rgba(167,139,250,.25);
+    transition: .3s ease;
+}
+
+.whatsapp-float strong {
+    font-size: 16px;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(167,139,250,.4);
+}
+
+@media(max-width:768px) {
+    .whatsapp-float {
+        right: 16px;
+        bottom: 18px;
+        padding: 13px;
+    }
+
+    .whatsapp-float span {
+        display: none;
+    }
+}
