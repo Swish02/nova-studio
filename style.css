@@ -1333,3 +1333,39 @@ footer .logo {
         grid-template-columns: 1fr;
     }
 }
+
+/* FINAL MOBILE NAVBAR FIX */
+@media (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: calc(100% + 15px);
+        left: 0;
+        right: 0;
+
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        padding: 12px 20px;
+        background: #191821;
+        border: 1px solid #302b3b;
+        border-radius: 12px;
+
+        z-index: 9999;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li a {
+        display: block;
+        padding: 14px 5px;
+    }
+}
