@@ -670,7 +670,7 @@ header {
                 box-shadow 0.35s ease;
 }
 
-.service-card::before {
+/* .service-card::before {
     content: "";
     position: absolute;
     width: 160px;
@@ -679,7 +679,7 @@ header {
     right: -80px;
     background: rgba(167, 139, 250, 0.12);
     transition: 0.35s ease;
-}
+} */
 
 .service-card:hover {
     transform: translateY(-10px);
