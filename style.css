@@ -301,11 +301,7 @@ header {
         grid-template-columns: 1fr;
     }
 }
-.service-card::before,
-.service-card::after {
-    display: none !important;
-    content: none !important;
-}
+
 /* ABOUT SECTION */
 
 #about {
